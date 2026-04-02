@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Bikalpa Chaulagain — Filmmaker, VFX Artist, Virtual Technology Creator. Portfolio of film, 3D, and broadcast work." />
+  <title>Bikalpa Chaulagain</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Syne:wght@400;500;700;800&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ── CURSOR ── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursor-trail"></div>
+
+  <!-- ── NAV ── -->
+  <nav class="nav" id="nav">
+    <a href="#hero" class="nav-logo">BC<span class="accent">.</span></a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about"      class="nav-link" data-text="About">About</a></li>
+      <li><a href="#skills"     class="nav-link" data-text="Skills">Skills</a></li>
+      <li><a href="#projects"   class="nav-link" data-text="Projects">Projects</a></li>
+      <li><a href="#experience" class="nav-link" data-text="Experience">Experience</a></li>
+      <li><a href="#tools"      class="nav-link" data-text="Tools">Tools</a></li>
+      <li><a href="#contact"    class="nav-link nav-link--cta" data-text="Contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero" class="hero">
+    <!-- Cinematic background with film-grain overlay -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-video-wrap">
+        <!-- Video placeholder — swap src for a real showreel -->
+        <div class="hero-poster">
+          <div class="film-grid"></div>
+          <div class="lens-flare"></div>
+        </div>
+      </div>
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="hero-tag">Open to work</span>
+        <span class="hero-location">📍 Moscow, Idaho · University of Idaho</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="hero-title__line hero-title__line--sm">Bikalpa</span>
+        <span class="hero-title__line hero-title__line--lg">Chaulagain</span>
+      </h1>
+
+      <p class="hero-tagline">
+        <span class="t-word">Filmmaker</span>
+        <span class="t-sep"> / </span>
+        <span class="t-word">VFX Artist</span>
+        <span class="t-sep"> / </span>
+        <span class="t-word">Virtual Creator</span>
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn--primary">View My Work</a>
+        <a href="#contact"  class="btn btn--ghost">Let's Talk</a>
+      </div>
+
+      <!-- Film-strip scroll hint -->
+      <div class="hero-scroll" aria-hidden="true">
+        <span class="scroll-label">scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+
+    <!-- Corner frame elements -->
+    <div class="frame-corner frame-corner--tl" aria-hidden="true"></div>
+    <div class="frame-corner frame-corner--tr" aria-hidden="true"></div>
+    <div class="frame-corner frame-corner--bl" aria-hidden="true"></div>
+    <div class="frame-corner frame-corner--br" aria-hidden="true"></div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-visual">
+          <!-- Photo placeholder with aspect ratio matching a film still -->
+          <div class="about-photo">
+            <div class="photo-placeholder">
+              <span class="photo-emoji">🎬</span>
+              <span class="photo-label">Photo coming soon</span>
+            </div>
+            <div class="photo-frame"></div>
+            <!-- Stats floating beside photo -->
+            <div class="stat-card stat-card--gpa">
+              <span class="stat-num">3.61</span>
+              <span class="stat-label">GPA</span>
+            </div>
+            <div class="stat-card stat-card--year">
+              <span class="stat-num">Soph.</span>
+              <span class="stat-label">Year</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-body">
+          <div class="section-eyebrow">01 — About</div>
+          <h2 class="section-title">Crafting worlds<br /><em>between frames</em></h2>
+
+          <p class="about-p">
+            I'm <strong>Bikalpa</strong> — a 19-year-old international student from <strong>Nepal</strong>
+            pursuing dual majors in <strong>Virtual Technology &amp; Design</strong> and
+            <strong>Film &amp; Television</strong> at the University of Idaho. I go by <strong>Bee</strong>.
+          </p>
+          <p class="about-p">
+            My work lives at the boundary where physical filmmaking ends and digital worlds begin.
+            I'm obsessed with <strong>VFX pipelines</strong>, <strong>real-time virtual production</strong>,
+            and the art of making audiences believe in things that were never really there.
+            On weekends you'll find me operating a live broadcast camera for
+            <strong>ESPN events</strong>, watching the exact same principles — framing, light,
+            timing — play out at full speed.
+          </p>
+          <p class="about-p">
+            Currently building towards a career that merges film production, VFX, and
+            virtual technology — the kind of work that appears on screens everywhere.
+          </p>
+
+          <div class="about-tags">
+            <span class="tag">🇳🇵 Nepal</span>
+            <span class="tag">🎓 U of Idaho</span>
+            <span class="tag">📡 ESPN Camera Op</span>
+            <span class="tag">🏋️ PPL Lifter</span>
+            <span class="tag">🚗 Car Enthusiast</span>
+          </div>
+
+          <a href="mailto:chau0517@vandals.uidaho.edu" class="btn btn--primary">Say Hello →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">02 — Skills</div>
+        <h2 class="section-title">What I <em>do</em></h2>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card" data-index="01">
+          <div class="skill-icon">◈</div>
+          <h3 class="skill-name">3D Modeling &amp; Texturing</h3>
+          <p class="skill-desc">Building detailed, production-ready assets using Autodesk 3ds Max with PBR texturing in Substance Painter.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--pct: 82%"></div></div>
+        </div>
+
+        <div class="skill-card" data-index="02">
+          <div class="skill-icon">✦</div>
+          <h3 class="skill-name">VFX &amp; Compositing</h3>
+          <p class="skill-desc">Designing visual effects for film and broadcast — from CG integration to lighting and rendering in Arnold.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--pct: 75%"></div></div>
+        </div>
+
+        <div class="skill-card" data-index="03">
+          <div class="skill-icon">▶</div>
+          <h3 class="skill-name">Film Production</h3>
+          <p class="skill-desc">Pre-production to post — cinematography, directing, and storytelling informed by real hands-on broadcast experience.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--pct: 80%"></div></div>
+        </div>
+
+        <div class="skill-card" data-index="04">
+          <div class="skill-icon">⬡</div>
+          <h3 class="skill-name">Virtual Production</h3>
+          <p class="skill-desc">Real-time environments in Unreal Engine for in-camera VFX and LED-wall virtual production workflows.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--pct: 70%"></div></div>
+        </div>
+
+        <div class="skill-card" data-index="05">
+          <div class="skill-icon">◉</div>
+          <h3 class="skill-name">Live Broadcast</h3>
+          <p class="skill-desc">Live camera operation for ESPN-level broadcast events — multi-camera setups, handheld, and sideline coverage.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--pct: 85%"></div></div>
+        </div>
+
+        <div class="skill-card" data-index="06">
+          <div class="skill-icon">⌘</div>
+          <h3 class="skill-name">Game &amp; Animation</h3>
+          <p class="skill-desc">Animation workflows and interactive experiences — from rigged character animation to Python game prototypes.</p>
+          <div class="skill-bar"><div class="skill-fill" style="--pct: 62%"></div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects" class="section projects">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">03 — Projects</div>
+        <h2 class="section-title">Selected <em>work</em></h2>
+        <p class="section-sub">A collection of 3D, film, and interactive projects.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <article class="project-card project-card--featured">
+          <div class="project-img">
+            <div class="project-img-placeholder">
+              <span>3D</span>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project ↗</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">3ds Max</span>
+              <span class="ptag">Substance Painter</span>
+              <span class="ptag">Arnold</span>
+            </div>
+            <h3 class="project-title">Cinematic 3D Environment</h3>
+            <p class="project-desc">A fully modeled and textured interior environment built for cinematic rendering. Focused on photorealistic lighting and material accuracy using Arnold's ray-trace engine.</p>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card">
+          <div class="project-img">
+            <div class="project-img-placeholder">
+              <span>UE5</span>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project ↗</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">Unreal Engine 5</span>
+              <span class="ptag">Virtual Production</span>
+            </div>
+            <h3 class="project-title">Virtual Production Stage</h3>
+            <p class="project-desc">Real-time environment designed for in-camera VFX — a virtual LED-wall stage built in Unreal Engine 5 with dynamic lighting and Lumen GI.</p>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card">
+          <div class="project-img">
+            <div class="project-img-placeholder">
+              <span>FILM</span>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project ↗</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">Film Production</span>
+              <span class="ptag">Cinematography</span>
+            </div>
+            <h3 class="project-title">Short Film — TBA</h3>
+            <p class="project-desc">A narrative short film project applying coursework in directing, cinematography, and post-production editing. Coming soon.</p>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card">
+          <div class="project-img">
+            <div class="project-img-placeholder">
+              <span>PY</span>
+            </div>
+            <div class="project-overlay">
+              <a href="#" class="project-link">View Project ↗</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-tags">
+              <span class="ptag">Python</span>
+              <span class="ptag">Pygame</span>
+            </div>
+            <h3 class="project-title">2D Game Prototype</h3>
+            <p class="project-desc">A game prototype built with Python and Pygame exploring collision detection, sprite animation, and basic game-loop logic as a programming exercise.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── EXPERIENCE ── -->
+  <section id="experience" class="section experience">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">04 — Experience</div>
+        <h2 class="section-title">Where I've <em>worked</em></h2>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-date">2023 — Present</span>
+              <span class="timeline-type">Broadcast</span>
+            </div>
+            <h3 class="timeline-role">Live Broadcast Camera Operator</h3>
+            <p class="timeline-org">ESPN · University of Idaho Athletics</p>
+            <p class="timeline-desc">Operating live broadcast cameras for ESPN-covered college sports events — multi-camera setups, sideline and handheld positions, real-time execution under broadcast pressure.</p>
+            <div class="timeline-tags">
+              <span class="ttag">Live TV</span>
+              <span class="ttag">ESPN</span>
+              <span class="ttag">Camera Op</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-date">2023 — Present</span>
+              <span class="timeline-type">University</span>
+            </div>
+            <h3 class="timeline-role">Procurement Technician</h3>
+            <p class="timeline-org">University of Idaho</p>
+            <p class="timeline-desc">Managing procurement processes and inventory logistics for university operations — building organizational and professional skills alongside creative studies.</p>
+            <div class="timeline-tags">
+              <span class="ttag">Logistics</span>
+              <span class="ttag">Operations</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-meta">
+              <span class="timeline-date">2023 — Present</span>
+              <span class="timeline-type">Education</span>
+            </div>
+            <h3 class="timeline-role">Student — VTD &amp; Film/TV</h3>
+            <p class="timeline-org">University of Idaho · GPA 3.61</p>
+            <p class="timeline-desc">Double major in Virtual Technology &amp; Design and Film &amp; Television — focusing on VFX pipelines, virtual production, 3D asset creation, and cinematic storytelling.</p>
+            <div class="timeline-tags">
+              <span class="ttag">VFX</span>
+              <span class="ttag">Film</span>
+              <span class="ttag">3D</span>
+              <span class="ttag">Virtual Production</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── TOOLS ── -->
+  <section id="tools" class="section tools-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow">05 — Tools &amp; Software</div>
+        <h2 class="section-title">My <em>toolkit</em></h2>
+      </div>
+
+      <div class="tools-grid">
+
+        <div class="tool-card">
+          <div class="tool-logo tool-logo--3ds">3ds</div>
+          <div class="tool-info">
+            <h3 class="tool-name">Autodesk 3ds Max</h3>
+            <p class="tool-cat">3D Modeling &amp; Animation</p>
+          </div>
+          <div class="tool-level">Advanced</div>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-logo tool-logo--sp">SP</div>
+          <div class="tool-info">
+            <h3 class="tool-name">Substance Painter</h3>
+            <p class="tool-cat">Texturing &amp; Materials</p>
+          </div>
+          <div class="tool-level">Advanced</div>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-logo tool-logo--arnold">Ar</div>
+          <div class="tool-info">
+            <h3 class="tool-name">Arnold Renderer</h3>
+            <p class="tool-cat">Photorealistic Rendering</p>
+          </div>
+          <div class="tool-level">Intermediate</div>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-logo tool-logo--ue">UE</div>
+          <div class="tool-info">
+            <h3 class="tool-name">Unreal Engine 5</h3>
+            <p class="tool-cat">Real-time &amp; Virtual Production</p>
+          </div>
+          <div class="tool-level">Intermediate</div>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-logo tool-logo--py">Py</div>
+          <div class="tool-info">
+            <h3 class="tool-name">Python / Pygame</h3>
+            <p class="tool-cat">Programming &amp; Prototyping</p>
+          </div>
+          <div class="tool-level">Beginner</div>
+        </div>
+
+        <div class="tool-card">
+          <div class="tool-logo tool-logo--gh">GH</div>
+          <div class="tool-info">
+            <h3 class="tool-name">GitHub &amp; Web</h3>
+            <p class="tool-cat">Version Control &amp; Hosting</p>
+          </div>
+          <div class="tool-level">Intermediate</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="section contact">
+    <div class="container">
+
+      <div class="contact-grid">
+
+        <div class="contact-left">
+          <div class="section-eyebrow">06 — Contact</div>
+          <h2 class="section-title">Let's <em>create</em><br />something.</h2>
+          <p class="contact-blurb">
+            Open to internships, collaborations, freelance projects, and conversations
+            about film, VFX, or virtual production. Don't hesitate to reach out.
+          </p>
+
+          <div class="contact-details">
+            <a href="mailto:chau0517@vandals.uidaho.edu" class="contact-email">
+              <span class="contact-icon">✉</span>
+              chau0517@vandals.uidaho.edu
+            </a>
+          </div>
+
+          <!-- Social links — placeholders -->
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+            <a href="#" class="social-link" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+              GitHub
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              Instagram
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact form -->
+        <div class="contact-right">
+          <form class="contact-form" id="contact-form" novalidate>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Name</label>
+                <input type="text" id="fname" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="femail">Email</label>
+                <input type="email" id="femail" name="email" placeholder="your@email.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="fsubject">Subject</label>
+              <input type="text" id="fsubject" name="subject" placeholder="What's this about?" />
+            </div>
+
+            <div class="form-group">
+              <label for="fmessage">Message</label>
+              <textarea id="fmessage" name="message" rows="5" placeholder="Hi Bikalpa, I'd love to work with you on…" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full">Send Message →</button>
+            <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-name">Bikalpa <span class="accent">"Bee"</span> Chaulagain</span>
+      <span class="footer-copy">© 2025 · Built with HTML, CSS &amp; JS</span>
+      <a href="#hero" class="footer-top">↑ Top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
